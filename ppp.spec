@@ -18,13 +18,13 @@ Summary(ru.UTF-8):	Демон ppp
 Summary(tr.UTF-8):	PPP sunucu süreci
 Summary(zh_CN.UTF-8):	PPP 配置和管理软件包
 Name:		ppp
-Version:	2.5.3
+Version:	2.5.5
 Release:	1
 Epoch:		3
 License:	distributable
 Group:		Networking/Daemons
 Source0:	https://download.samba.org/pub/ppp/%{name}-%{version}.tar.gz
-# Source0-md5:	48e6bf5a9a2530eadc6e650a3402fd2b
+# Source0-md5:	8ee78b09a53509e6681eda3455e60a4a
 Source1:	%{name}.pamd
 Source2:	%{name}.pon
 Source3:	%{name}.poff
@@ -106,7 +106,7 @@ Pliki nagłówkowe potrzebne do budowania wtyczek dla pppd.
 Summary:	PPPoATM plugin for pppd
 Summary(pl.UTF-8):	Wtyczka PPPoATM dla pppd
 Group:		Libraries
-Requires:	%{name} = %{epoch}:%{version}-%{release}
+Requires:	%{name}%{?_isa} = %{epoch}:%{version}-%{release}
 
 %description plugin-pppoatm
 PPPoATM plugin for pppd.
